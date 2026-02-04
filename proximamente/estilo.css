@@ -1,0 +1,205 @@
+/* Universal Selector margin/padding Reset
+* {
+	margin:0;
+	padding:0;
+	}*/
+	
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        outline: 0;
+        font-weight: inherit;
+        font-style: inherit;
+        font-size: 100%;
+        font-family: inherit;
+        vertical-align: baseline;
+}
+/* remember to define focus styles! */
+:focus {
+        outline: 0;
+}
+body {
+        line-height: 1;
+        color: black;
+        background: white;
+}
+ol, ul {
+        list-style: none;
+}
+/* tables still need 'cellspacing="0"' in the markup */
+table {
+        border-collapse: separate;
+        border-spacing: 0;
+}
+caption, th, td {
+        text-align: left;
+        font-weight: normal;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+        content: "";
+}
+blockquote, q {
+        quotes: "" "";
+}
+
+
+body	{
+	background:#2a3276 url(fondo.jpg) no-repeat center top;
+	margin: 0 auto;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:17px;
+	letter-spacing: 0.04em;
+	line-height:normal;
+	color:#FFFFFF;
+	}
+
+h1#proximamente	{
+	font-family:Arial, Helvetica, Verdana;
+	font-weight:bold;
+	font-size:22px;
+	color:#FFFFFF;
+	line-height: 1.2em;
+	}
+	
+.texto	{
+	margin: 20px 0 0 0;
+	width:419px;
+	height:184px;
+	}
+
+.contenedor	{
+	margin: 0 auto;
+	width: 900px;
+	}
+.titulo	a{
+	background:url(titulo.jpg);
+	display:block;
+	width:419px;
+	height:52px;
+	}
+
+.columna-izquierda	{
+	margin: 150px 0 0 0;
+	width:419px;
+	height:289px;
+	float:left;
+	}
+	
+.columna-derecha	{
+	display:block;
+	width:481px;
+	height:289px;
+	background:url(almohadas.jpg);
+	float:right;
+	margin: 150px 0 0 0;
+	}
+	
+.ingresedatos	{
+	background-image:url(ingrese-sus-datos.jpg);
+	float:left;
+	width:419px;
+	height:33px;
+	}
+
+.formulario	{
+	width:900px;
+	background-image:url(form.jpg);
+	clear:both;
+	height:126px;
+		}
+	
+#casillero	{
+	margin: 30px 0 0 22px;
+	/ margin: 31px 0 0 19px; /*para que lo interprete IE7*/
+	height: 34px;
+	background-color: transparent;
+	border:none;
+	text-indent:0.1em;
+	outline:0px;
+	color:#CC9900;
+	text-transform: uppercase;
+	font-weight:bolder;
+	font-size:24px;
+		}
+#casillero, x:-moz-any-link, x:only-child {
+    margin: 29px 0 0 17px;
+}
+
+#casillero1	{
+	margin: 8px 0 0 22px;
+	height: 34px;
+	background-color: transparent;
+	border:none;
+	text-indent:0.1em;
+	outline:0px;
+	color:#CC9900;
+	text-transform: uppercase;
+	font-weight:bolder;
+	font-size:24px;
+		}
+#casillero1, x:-moz-any-link, x:only-child {
+    margin: 7px 0 0 17px;
+}
+		
+#comentario	{
+	float:left;
+	font-family:Arial, Helvetica, sans-serif;
+	margin: 32px 0 0 18px;
+	/ margin: 34px 0 0 8px; /*para que lo interprete IE7*/
+	height: 70px;
+	background-color: transparent;
+	border:none;
+	text-indent:0.1em;
+	outline:0px;
+	color:#CC9900;
+	text-transform: uppercase;
+	font-weight:bolder;
+	font-size:15px;
+		}
+#comentario, x:-moz-any-link, x:only-child {
+    margin: 34px 0 0 18px;
+	width:340px;
+}
+
+#izq	{
+	float:left;
+	width:370px;
+	}
+#der	{
+	float:left;
+	width:370px;
+	}
+.enviar	{
+	float:left;
+	width:139px;
+	height:100px;
+	margin: 19px 0 0 20px;
+	border:none;
+	background-image:url(navegacion.png);
+	outline:0px;
+	display:block;
+	text-indent:-9999px;
+	background-color:transparent;
+	}
+.enviar:hover	{
+	background:url(navegacion.png) no-repeat 0 -100px;
+	background-color:transparent;
+	}
+	
+.pie {
+	clear:both;
+	margin: 10px 0 0 0;
+	}
+.pie p	{
+	font:13px Arial, Helvetica, sans-serif;
+	text-align:center;
+	}
