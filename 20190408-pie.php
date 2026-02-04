@@ -9,7 +9,7 @@
      </div>
         
         <div id="contacto">
-         <a href="contacto.php" title="Contacto"><span></span></a>    </div>
+         <a href="contacto.html" title="Contacto"><span></span></a>    </div>
 
         <div id="catalogo">
          <a href="https://joom.ag/TV6W" title="Catalogo Digital Fibrargent" target="_blank"><span></span></a>    </div>

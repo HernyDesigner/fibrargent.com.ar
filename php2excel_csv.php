@@ -1,11 +1,11 @@
 <?php
 include "libmail.php";
 $m= new Mail;
-//correo desde el que se enviará
+//correo desde el que se enviarï¿½
 $m->From( "info@fibrargent.com.ar");
-//correo al que se enviará. Se puede poner en ambos lugares el mismo correo
+//correo al que se enviarï¿½. Se puede poner en ambos lugares el mismo correo
 $m->To( "suamir@elbolson.com");
-//el subject del email, será el email que haya escrito el usuario, salvo que lo cambiemos, pon lo que quieras
+//el subject del email, serï¿½ el email que haya escrito el usuario, salvo que lo cambiemos, pon lo que quieras
 $m->Subject( "Mensaje desde la Web" );
 //variables que hayamos declarado en la pelicula de flash
 $m->Body( "Ingrese su Nombre:
@@ -14,12 +14,12 @@ Ingrese su direccion de E-mail:
 $_POST[email]
 Escriba su Mensaje:
 $_POST[mensaje]" );
-//Si queremos que el correo se envíe a más cuentas de correo, quitar las barras de comentario y especificar los correos
+//Si queremos que el correo se envï¿½e a mï¿½s cuentas de correo, quitar las barras de comentario y especificar los correos
 $m->Cc( "hernansgodoy@hotmail.com");
 $m->Priority(1) ;
 $m->Send();
 ?>
 
 <script language="javascript">
-window.location="contacto.php";
+window.location="contacto.html";
 </script>
